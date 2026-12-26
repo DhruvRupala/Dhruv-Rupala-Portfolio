@@ -166,32 +166,39 @@ export const Hero = () => {
             </motion.div>
           </motion.div>
 
-          {/* Profile Image */}
-          <motion.div
-            className="flex justify-center order-1 lg:order-2"
-            initial={{ opacity: 0, scale: 0.8 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.8, ease: 'easeOut', delay: 0.2 }}
-          >
-            <div className="relative">
-              {/* Animated gradient glow behind image */}
-              <div className="absolute inset-0 gradient-accent rounded-full blur-3xl opacity-20 animate-glow-pulse scale-110" />
+         {/* Profile Image */}
+<motion.div
+  className="flex justify-center order-1 lg:order-2"
+  initial={{ opacity: 0, scale: 0.8 }}
+  animate={{ opacity: 1, scale: 1 }}
+  transition={{ duration: 0.8, ease: 'easeOut', delay: 0.2 }}
+>
+  <div className="relative">
 
-              {/* Rotating gradient ring */}
-              <div className="relative w-56 h-56 sm:w-64 sm:h-64 md:w-72 md:h-72 lg:w-80 lg:h-80 xl:w-[22rem] xl:h-[22rem]">
-                <div className="absolute inset-0 rounded-full animate-gradient-rotate">
-                  <div className="w-full h-full rounded-full gradient-primary p-[3px]">
-                    <div className="w-full h-full rounded-full bg-background" />
-                  </div>
-                </div>
+    {/* Animated gradient glow */}
+    <div className="absolute inset-0 gradient-accent rounded-full blur-3xl opacity-20 animate-glow-pulse scale-110" />
 
-                {/* Actual image */}
-                <img
-                  src={profileImage}
-                  alt="Dhruv Rupala — Full-Stack Developer"
-                  className="absolute inset-[6px] w-[calc(100%-12px)] h-[calc(100%-12px)] object-cover rounded-full"
-                />
-              </div>
+    {/* Rotating gradient ring */}
+    <div className="relative w-56 h-56 sm:w-64 sm:h-64 md:w-72 md:h-72 lg:w-80 lg:h-80 xl:w-[22rem] xl:h-[22rem]">
+
+      <div className="absolute inset-0 rounded-full animate-gradient-rotate">
+        <div className="w-full h-full rounded-full gradient-primary p-[3px]">
+          <div className="w-full h-full rounded-full bg-background" />
+        </div>
+      </div>
+
+      {/* Profile Image Container */}
+      <div className="absolute inset-[6px] rounded-full overflow-hidden bg-white">
+        <img
+          src={profileImage}
+          alt="Dhruv Rupala — Full-Stack Developer"
+          className="w-full h-full object-cover object-top scale-[0.90] translate-y-[4%]"
+        />
+      </div>
+
+    </div>
+  </div>
+</motion.div>
 
               </div>
           </motion.div>

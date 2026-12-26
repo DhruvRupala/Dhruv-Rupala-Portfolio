@@ -187,7 +187,7 @@ export const Hero = () => {
 
                 {/* Actual image */}
                 <img
-                  src={profileImage}
+                  src={Degree Phtoto}
                   alt="Dhruv Rupala — Full-Stack Developer"
                   className="absolute inset-[6px] w-[calc(100%-12px)] h-[calc(100%-12px)] object-cover rounded-full"
                 />

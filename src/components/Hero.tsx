@@ -2,7 +2,7 @@ import { ArrowRight, Download, Github, Linkedin, Mail, Instagram, ChevronDown } 
 import { Button } from '@/components/ui/button';
 import { motion } from 'framer-motion';
 import { useState, useEffect } from 'react';
-import profileImage from '@/assets/profile.jpg';
+import profileImage from '@/assets/Degree Photo.jpg';
 
 const roles = [
   'Software Engineer',
@@ -187,7 +187,7 @@ export const Hero = () => {
 
                 {/* Actual image */}
                 <img
-                  src={Degree Phtoto}
+                  src={profileImage}
                   alt="Dhruv Rupala — Full-Stack Developer"
                   className="absolute inset-[6px] w-[calc(100%-12px)] h-[calc(100%-12px)] object-cover rounded-full"
                 />
